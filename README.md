@@ -5,8 +5,8 @@ Jekyll site for GitHub Pages.
 ## Development
 
 ```bash
-bundle install
-bundle exec jekyll serve
+make serve   # Start local server at http://localhost:4000
+make stop    # Stop server
 ```
 
 Open http://localhost:4000
@@ -25,9 +25,9 @@ Open http://localhost:4000
 ├── assets/css/style.scss
 ├── index.md
 ├── about.md
-└── blog.md
+└── posts.md
 ```
 
 ## Posts
 
-Create files in `_posts/` with format `YYYY-MM-DD-title.md`. URLs will be `/blog/title/`.
+Create files in `_posts/` with format `YYYY-MM-DD-title.md`. Add `slug` in front matter. URLs will be `/posts/slug/`.

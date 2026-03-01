@@ -8,6 +8,7 @@ url: "https://darkfactoryid.github.io" # the base hostname & protocol for your s
 # Build settings
 markdown: kramdown
 highlighter: rouge
+future: true
 
 # Plugins (GitHub Pages supported)
 plugins:
@@ -20,6 +21,9 @@ exclude:
   - Gemfile.lock
   - node_modules
   - vendor
+  - Makefile
+  - docker-compose.yml
+  - README.md
 
 # Defaults
 defaults:
@@ -28,7 +32,7 @@ defaults:
       type: "posts"
     values:
       layout: "post"
-      permalink: /blog/:title/
+      permalink: /posts/:slug/
   - scope:
       path: ""
     values:

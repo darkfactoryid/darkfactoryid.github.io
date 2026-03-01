@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Blog
-permalink: /blog/
+title: Posts
+permalink: /posts/
 ---
 
-# Blog
+# Posts
 
 Stay updated with our latest news, tutorials, and insights.
 
