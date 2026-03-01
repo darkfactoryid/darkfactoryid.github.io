@@ -1,6 +1,6 @@
 # Site settings
 title: Dark Factory ID
-description: Dark Factory ID - Creative Digital Solutions
+description: Dark Factory ID
 author: Dark Factory ID
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://darkfactoryid.github.io" # the base hostname & protocol for your site
@@ -21,9 +21,6 @@ exclude:
   - node_modules
   - vendor
 
-# Collections
-collections_dir: collections
-
 # Defaults
 defaults:
   - scope:
@@ -31,7 +28,7 @@ defaults:
       type: "posts"
     values:
       layout: "post"
-      permalink: /blog/:year/:month/:day/:title/
+      permalink: /blog/:title/
   - scope:
       path: ""
     values:
