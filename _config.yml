@@ -1,0 +1,38 @@
+# Site settings
+title: Dark Factory ID
+description: Dark Factory ID - Creative Digital Solutions
+author: Dark Factory ID
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://darkfactoryid.github.io" # the base hostname & protocol for your site
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+# Plugins (GitHub Pages supported)
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Collections
+collections_dir: collections
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      permalink: /blog/:year/:month/:day/:title/
+  - scope:
+      path: ""
+    values:
+      layout: "default"
